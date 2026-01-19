@@ -1,0 +1,7 @@
+.cards {
+  background: #ffee00;
+  padding: 1rem;
+  border-radius: 12px;
+  width: 380px;      /* 🔥 LIMIT WIDTH */
+  margin: 2rem auto;
+}

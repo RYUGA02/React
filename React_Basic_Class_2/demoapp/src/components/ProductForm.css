@@ -1,0 +1,56 @@
+/* Outer wrapper */
+form {
+  background-color: #a78bfa; /* purple card */
+  padding: 30px 40px;
+  border-radius: 12px;
+  width: 500px;
+  margin: 40px auto; /* center on page */
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* Each input row */
+form div {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 15px;
+}
+
+/* Labels */
+form label {
+  width: 80px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #1f2937;
+}
+
+/* Inputs */
+form input {
+  width: 220px;
+  padding: 6px 10px;
+  border-radius: 4px;
+  border: none;
+  outline: none;
+  font-size: 14px;
+}
+
+/* Button container */
+form div:last-child {
+  margin-top: 20px;
+}
+
+/* Submit button */
+form button {
+  background-color: #3b0764; /* dark purple */
+  color: white;
+  border: none;
+  padding: 10px 28px;
+  border-radius: 10px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+form button:hover {
+  background-color: #581c87;
+}

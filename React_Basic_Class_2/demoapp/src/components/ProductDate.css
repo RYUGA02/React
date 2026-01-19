@@ -1,0 +1,22 @@
+.product-date {
+  background: #111;
+  color: white;
+  padding: 0.6rem;
+  border-radius: 10px;
+  width: 80px;
+  text-align: center;
+  box-shadow: inset 0 0 0 2px #555;
+}
+
+.product-date__month {
+  font-size: 0.75rem;
+}
+
+.product-date__year {
+  font-size: 0.75rem;
+}
+
+.product-date__day {
+  font-size: 1.4rem;
+  font-weight: bold;
+}
